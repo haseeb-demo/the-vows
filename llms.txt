@@ -1,0 +1,9 @@
+# /The Vows/
+
+Canonical Origin: https://haseeb-demo.github.io/the-vows
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/the-vows/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/the-vows/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/the-vows/robots.txt): Crawler rules and permissions.
